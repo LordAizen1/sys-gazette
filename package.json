@@ -1,0 +1,23 @@
+{
+  "name": "sys-gazette",
+  "version": "0.1.0",
+  "description": "System information as a designed magazine artefact",
+  "type": "module",
+  "bin": {
+    "sys-gazette": "./bin/sys-gazette.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "start":        "node bin/sys-gazette.js",
+    "dev":          "node --watch bin/sys-gazette.js",
+    "embed-fonts":  "node scripts/embed-fonts.js"
+  },
+  "dependencies": {
+    "mri": "^1.2.0",
+    "open": "^10.1.0",
+    "systeminformation": "^5.23.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
