@@ -12,14 +12,15 @@ ${fjordFonts || FONT_IMPORT}
 /* ─── Reset ─────────────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-/* ─── Tokens ─────────────────────────────────────────────────────────────── */
+/* ─── Tokens — Koenigsegg carbon fibre ───────────────────────────────────── */
 :root {
-  --bg:          #171A21;
-  --fg:          #F0EDE5;
-  --fg-muted:    #5A6070;
-  --fg-mid:      #9AA0AE;
-  --border:      rgba(227,184,15,0.14);
-  --accent:      #E3B80F;
+  --bg:          #161618;
+  --fg:          #E8E4DC;
+  --fg-muted:    #5A5A58;
+  --fg-mid:      #8A8880;
+  --border:      rgba(232,228,220,0.10);
+  --accent:      #E8E4DC;
+  --accent-gold: #E3B80F;
   --danger:      #C83E29;
   --blue:        #1A377A;
 
@@ -32,7 +33,7 @@ ${fjordFonts || FONT_IMPORT}
 
 /* ─── Page ───────────────────────────────────────────────────────────────── */
 html, body {
-  background: var(--bg);
+  background-color: #161618;
   color: var(--fg);
   font-family: var(--f-body);
   font-size: 15px;
@@ -200,6 +201,7 @@ html, body {
 }
 
 /* ─── Progress bar ───────────────────────────────────────────────────────── */
+.spec-entry { break-inside: avoid; }
 .bar {
   height: 1px;
   background: var(--border);
@@ -400,10 +402,16 @@ html, body {
 }
 
 /* ─── Magazine layout ────────────────────────────────────────────────────── */
-html, body { background: #0A0C10; }
+html, body { background-color: #171A21; }
 .gazette {
-  background: #171A21;
-  box-shadow: 0 6px 60px rgba(0,0,0,0.70), 0 2px 8px rgba(227,184,15,0.08);
+  background-color: rgb(32, 32, 32);
+  background-image:
+    linear-gradient(45deg, black 25%, transparent 25%, transparent 75%, black 75%, black),
+    linear-gradient(45deg, black 25%, transparent 25%, transparent 75%, black 75%, black),
+    linear-gradient(to bottom, rgb(8, 8, 8), rgb(32, 32, 32));
+  background-size:     10px 10px, 10px 10px, 10px 5px;
+  background-position: 0px 0px,   5px 5px,   0px 0px;
+  box-shadow: 0 6px 60px rgba(0,0,0,0.80), 0 2px 8px rgba(0,0,0,0.50);
   margin: 1.5rem auto;
 }
 .gazette-body--cols-2 {

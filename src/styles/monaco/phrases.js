@@ -29,7 +29,7 @@ export function uptimeBucket(seconds) {
 export const cpu = {
   light: [
     v => `comfortable. ${v} percent. nothing to hide.`,
-    v => `the processor was at ease. ${v} percent — a Sunday morning in a city that hadn't woken up yet.`,
+    v => `the processor was at ease. ${v} percent. A Sunday morning in a city that hadn't woken up yet.`,
     v => `quiet. ${v} percent load. the kind of quiet that makes you nervous.`,
   ],
   medium: [

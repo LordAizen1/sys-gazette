@@ -11,15 +11,32 @@ if (opts.listStyles) {
   process.exit(0);
 }
 
+const frames = ['⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '⠏'];
+let frameIdx = 0;
+let spinner;
+
+if (process.stdout.isTTY) {
+  spinner = setInterval(() => {
+    process.stdout.write(`\r${frames[frameIdx++ % frames.length]}  collecting`);
+  }, 80);
+}
+
+function stopSpinner() {
+  if (spinner) {
+    clearInterval(spinner);
+    process.stdout.write('\r\x1b[K');
+  }
+}
+
 run(opts)
   .then(result => {
+    stopSpinner();
     if (result.type === 'terminal') {
       process.stdout.write(result.content + '\n');
-    } else {
-      console.log(`  → ${result.path}`);
     }
   })
   .catch(err => {
+    stopSpinner();
     console.error(err.message);
     process.exit(1);
   });

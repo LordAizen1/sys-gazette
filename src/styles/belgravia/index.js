@@ -122,9 +122,6 @@ export function buildBlocks(snapshot, edition, rng) {
   }
 
   // ── 9–10. APPOINTMENTS ───────────────────────────────────────────────────
-  const memBucket  = P.memoryBucket(memory.usedPercent);
-  const memPhrase  = pick(rng, P.memory[memBucket])(memory.usedPercent);
-
   blocks.push(B.kicker({ text: 'APPOINTMENTS' }));
   blocks.push(B.specBlock({
     title: null,
@@ -139,8 +136,6 @@ export function buildBlocks(snapshot, edition, rng) {
       ...(system.terminal ? [{ label: 'TERMINAL', value: system.terminal }] : []),
       ...(system.desktopEnv ? [{ label: 'ENVIRONMENT', value: system.desktopEnv }] : []),
     ],
-    prose:  memPhrase,
-    layout: 'two-column',
   }));
 
   // ── 11. Rule hairline ─────────────────────────────────────────────────────

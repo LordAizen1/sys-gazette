@@ -31,7 +31,7 @@ function redactSnapshot(snapshot) {
   return {
     ...snapshot,
     system:  { ...snapshot.system,  hostname: '[redacted]' },
-    network: { ...snapshot.network, localIp: null },
+    network: { ...snapshot.network, localIp: '[redacted]' },
   };
 }
 
@@ -71,7 +71,7 @@ export async function run(opts = {}) {
 
   const today = new Date().toISOString().slice(0, 10);
   const rng   = makeRng(today, snapshot.system.hostname, style, seed);
-  process.stderr.write(`sys-gazette seed: ${rng.seed}\n`);
+
 
   const blocks = builder(snapshot, edition, rng);
 

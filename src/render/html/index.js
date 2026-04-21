@@ -54,14 +54,17 @@ function renderBlock(block) {
       return `<p class="paragraph paragraph-${block.align || 'left'}">${e(block.text)}</p>`;
 
     case 'spec': {
-      const valueHtml = block.barPercent !== undefined
-        ? `${e(String(block.value))}${bar(block.barPercent, block.barPercent > 90)}`
-        : e(String(block.value));
-      return `
+      const barHtml = block.barPercent !== undefined
+        ? bar(block.barPercent, block.barPercent > 90)
+        : '';
+      const rowHtml = `
         <div class="spec-row ${block.leader ? 'spec-row-leader' : ''}">
           <span class="spec-label">${e(block.label)}</span>
-          <span class="spec-value">${valueHtml}</span>
+          <span class="spec-value">${e(String(block.value))}</span>
         </div>`;
+      return barHtml
+        ? `<div class="spec-entry">${rowHtml}${barHtml}</div>`
+        : rowHtml;
     }
 
     case 'spec-block': {
@@ -70,14 +73,17 @@ function renderBlock(block) {
         : '';
 
       const rowsHtml = block.rows.map(r => {
-        const valueHtml = r.barPercent !== undefined
-          ? `${e(r.value)}${bar(r.barPercent, r.barPercent > 90)}`
-          : e(r.value);
-        return `
+        const barHtml = r.barPercent !== undefined
+          ? bar(r.barPercent, r.barPercent > 90)
+          : '';
+        const rowHtml = `
           <div class="spec-row">
             <span class="spec-label">${e(r.label)}</span>
-            <span class="spec-value">${valueHtml}</span>
+            <span class="spec-value">${e(r.value)}</span>
           </div>`;
+        return barHtml
+          ? `<div class="spec-entry">${rowHtml}${barHtml}</div>`
+          : rowHtml;
       }).join('');
 
       if (block.layout === 'two-column' && block.prose) {

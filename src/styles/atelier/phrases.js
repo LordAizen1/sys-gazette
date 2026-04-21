@@ -17,7 +17,7 @@ export function uptimeBucket(seconds) {
 
 export const cpu = {
   light:    [v => `Nominal load. ${v}% of capacity engaged.`,
-             v => `Processor operating at ${v}% — well within parameters.`],
+             v => `Processor operating at ${v}%, well within parameters.`],
   medium:   [v => `Sustained workload at ${v}%. Performance envelope observed.`],
   heavy:    [v => `Load at ${v}%. Extended performance window open.`],
   critical: [v => `${v}% load. All cores committed. Monitoring advised.`],
@@ -55,5 +55,5 @@ export const editorNote = {
   'emergency':   p => `Power reserve at ${p}%. Discharge in progress. Orderly shutdown recommended.`,
   'blackout':    () => `Network layer unresponsive. No active interface detected. Isolation confirmed.`,
   'cargo-warning': p => `Primary storage at ${p}% capacity. Capacity management required before next operational cycle.`,
-  'busy-day':    n => `${n} active processes logged — above the established baseline. Elevated operational tempo noted.`,
+  'busy-day':    n => `${n} active processes logged, above the established baseline. Elevated operational tempo noted.`,
 };

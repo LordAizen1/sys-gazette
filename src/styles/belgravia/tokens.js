@@ -1,9 +1,9 @@
 export const tokens = {
-  bg:        '#f5ede0',
-  fg:        '#2a2018',
-  fgMuted:   '#7a6a54',
-  accent:    '#4a3828',
-  accentWarm:'#8b6040',
-  border:    '#e0d0bc',
+  bg:        '#005030',
+  fg:        '#F5F0E8',
+  fgMuted:   'rgba(245,240,232,0.45)',
+  accent:    '#F5F0E8',
+  accentWarm:'#006840',
+  border:    'rgba(245,240,232,0.16)',
   minWidth:  80,
 };

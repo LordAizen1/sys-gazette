@@ -1,10 +1,10 @@
 export const tokens = {
   palette: {
-    bg:       '#f4f0e4',
-    fg:       '#1c1810',
-    fgMuted:  '#8a7a60',
-    accent:   '#8b1a1a',
-    border:   '#d8ceb8',
+    bg:       '#F6F6F4',
+    fg:       '#1A2732',
+    fgMuted:  '#C0C0C0',
+    accent:   '#C0C0C0',
+    border:   '#D2D2D2',
   },
   minWidth: 80,
 };

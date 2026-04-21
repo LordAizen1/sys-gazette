@@ -13,12 +13,12 @@ ${palazzoFonts || FONT_IMPORT}
 
 /* ─── Tokens ─────────────────────────────────────────────────────────────── */
 :root {
-  --bg:        #F8F7F3;
+  --bg:        #C0C0C0;
   --fg:        #1A2732;
-  --fg-muted:  #A4AAAE;
-  --silver:    #A4AAAE;
-  --border:    #DFE5E6;
-  --bg-subtle: rgba(164, 170, 174, 0.06);
+  --fg-muted:  #6A7278;
+  --silver:    #1A2732;
+  --border:    #9A9E9E;
+  --bg-subtle: rgba(26,39,50,0.05);
 
   --f-serif:   'EB Garamond', Georgia, 'Times New Roman', serif;
   --f-display: 'EB Garamond', Georgia, 'Times New Roman', serif;
@@ -171,7 +171,7 @@ html, body {
 }
 
 /* ─── Spec rows ──────────────────────────────────────────────────────────── */
-.spec-block { margin-bottom: 0.6rem; }
+.spec-block { margin-bottom: 1.2rem; }
 
 .spec-block-title {
   font-family: var(--f-serif);
@@ -211,11 +211,19 @@ html, body {
 
 /* ─── Progress bar ───────────────────────────────────────────────────────── */
 /* 1px ruled underline — not a pill, not a bar, a line */
+.spec-entry {
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+}
+.spec-entry > .spec-row {
+  border-bottom: none;
+}
 .bar {
   height: 1px;
   background: var(--border);
   border-radius: 0;
-  margin-top: 0.5rem;
+  margin-top: 0;
   overflow: hidden;
 }
 .bar-fill {
@@ -431,9 +439,9 @@ html, body {
 }
 
 /* ─── Magazine layout ────────────────────────────────────────────────────── */
-html, body { background: #C0C5C8; }
+html, body { background: #A8A8A8; }
 .gazette {
-  background: #F8F7F3;
+  background: #C0C0C0;
   box-shadow: 0 6px 60px rgba(0,0,0,0.32), 0 2px 8px rgba(0,0,0,0.18);
   margin: 1.5rem auto;
 }
@@ -443,11 +451,12 @@ html, body { background: #C0C5C8; }
   column-rule: 1px solid var(--border);
   padding-top: 0.5rem;
 }
-.spec-block, .callout, .swatch-grid, .pull-quote {
+.callout, .swatch-grid, .pull-quote {
   break-inside: avoid;
 }
 .gazette-body .kicker {
   float: none;
+  clear: none;
   margin-left: 0;
   width: auto;
   text-align: left;

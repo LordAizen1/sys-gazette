@@ -14,16 +14,16 @@ ${monacoFonts || FONT_IMPORT}
 
 /* ─── Tokens ─────────────────────────────────────────────────────────────── */
 :root {
-  --bg:            #000000;
-  --fg:            #E8E8E8;
-  --fg-mid:        #B1B0B0;
-  --fg-muted:      #3A3A3A;
-  --gold:          #187CBF;
-  --gold-bright:   #3BAEE8;
-  --gold-dim:      #0E4A72;
-  --danger:        #c84040;
-  --border:        rgba(24,124,191,0.12);
-  --border-mid:    rgba(24,124,191,0.22);
+  --bg:            #1C4F8A;
+  --fg:            #F0EBD8;
+  --fg-mid:        #C8D0E0;
+  --fg-muted:      rgba(240,235,216,0.35);
+  --gold:          #F0EBD8;
+  --gold-bright:   #FFFFFF;
+  --gold-dim:      #0E2A58;
+  --danger:        #FF6B6B;
+  --border:        rgba(240,235,216,0.15);
+  --border-mid:    rgba(240,235,216,0.28);
   --f-display:     'Playfair Display', Georgia, serif;
   --f-body:        'EB Garamond', Georgia, serif;
   --f-mono:        'JetBrains Mono', Consolas, monospace;
@@ -32,10 +32,10 @@ ${monacoFonts || FONT_IMPORT}
 
 /* ─── Page — carbon fibre weave ──────────────────────────────────────────── */
 html, body {
-  background-color: #020100;
+  background-color: #1C4F8A;
   background-image:
-    repeating-linear-gradient(45deg,  rgba(24,124,191,0.04) 0px, rgba(24,124,191,0.04) 1px, transparent 1px, transparent 4px),
-    repeating-linear-gradient(-45deg, rgba(0,0,0,0.25)      0px, rgba(0,0,0,0.25)      1px, transparent 1px, transparent 4px);
+    repeating-linear-gradient(45deg,  rgba(255,255,255,0.04) 0px, rgba(255,255,255,0.04) 1px, transparent 1px, transparent 4px),
+    repeating-linear-gradient(-45deg, rgba(0,0,0,0.15)       0px, rgba(0,0,0,0.15)      1px, transparent 1px, transparent 4px);
   background-size: 4px 4px;
   color: #e8d498;
   font-family: var(--f-body);
@@ -256,6 +256,7 @@ html, body {
 }
 
 /* ─── Progress bar ───────────────────────────────────────────────────────── */
+.spec-entry { break-inside: avoid; }
 .bar { height: 1px; background: rgba(200,150,30,0.15); margin-top: 0.4rem; overflow: hidden; }
 .bar-fill { height: 100%; background: var(--gold-dim); }
 .bar-danger .bar-fill { background: var(--danger); }

@@ -1,11 +1,11 @@
 export const tokens = {
   palette: {
-    bg:          '#f7f6f3',
-    fg:          '#1a1a18',
-    fgMuted:     '#8a8a84',
-    accent:      '#1a1a18',
-    accentColor: '#3a5f8a',
-    border:      '#e0deda',
+    bg:          '#161618',
+    fg:          '#E8E4DC',
+    fgMuted:     '#5A5A58',
+    accent:      '#E3B80F',
+    accentColor: '#1A377A',
+    border:      'rgba(232,228,220,0.10)',
   },
   minWidth: 80,
 };

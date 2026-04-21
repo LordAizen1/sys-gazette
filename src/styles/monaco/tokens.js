@@ -1,7 +1,7 @@
 export const tokens = {
   palette: {
-    bg: '#080604', fg: '#e8dcc8', fgMuted: '#5a5040',
-    accent: '#c8342a', accentDim: '#7a2018', border: '#1a1410',
+    bg: '#1C4F8A', fg: '#F0EBD8', fgMuted: 'rgba(240,235,216,0.35)',
+    accent: '#F0EBD8', accentDim: '#0E2A58', border: 'rgba(240,235,216,0.15)',
   },
   minWidth: 80,
 };

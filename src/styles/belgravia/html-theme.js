@@ -13,13 +13,13 @@ ${belgraviaFonts || FONT_IMPORT}
 
 /* ─── Tokens ─────────────────────────────────────────────────────────────── */
 :root {
-  --bg:           #01655C;
+  --bg:           #005030;
   --fg:           #F5F0E8;
   --fg-muted:     rgba(245,240,232,0.45);
   --fg-mid:       rgba(245,240,232,0.72);
   --accent:       #F5F0E8;
-  --accent-warm:  #037A68;
-  --accent-light: #9ABFBB;
+  --accent-warm:  #006840;
+  --accent-light: #7AAF9A;
   --border:       rgba(245,240,232,0.16);
   --border-mid:   rgba(245,240,232,0.28);
 
@@ -185,7 +185,7 @@ html, body {
 }
 
 /* ─── Spec rows ──────────────────────────────────────────────────────────── */
-.spec-block { margin-bottom: 0.2rem; }
+.spec-block { margin-bottom: 1.4rem; }
 
 .spec-block-title {
   font-family: var(--f-display);
@@ -223,6 +223,7 @@ html, body {
 }
 
 /* ─── Progress bar ───────────────────────────────────────────────────────── */
+.spec-entry { break-inside: avoid; }
 .bar {
   height: 2px;
   background: rgba(245,240,232,0.22);
@@ -449,9 +450,9 @@ html, body {
 }
 
 /* ─── Magazine layout ────────────────────────────────────────────────────── */
-html, body { background: #001A17; }
+html, body { background: #00281A; }
 .gazette {
-  background: #01655C;
+  background: #005030;
   box-shadow: 0 6px 60px rgba(0,0,0,0.60), 0 2px 8px rgba(0,0,0,0.40);
   margin: 1.5rem auto;
 }
@@ -461,7 +462,7 @@ html, body { background: #001A17; }
   column-rule: 1px solid var(--border);
   padding-top: 0.5rem;
 }
-.spec-block, .callout, .swatch-grid, .pull-quote, .designer-spec, .colophon {
+.callout, .swatch-grid, .pull-quote, .designer-spec, .colophon {
   break-inside: avoid;
 }
     `,

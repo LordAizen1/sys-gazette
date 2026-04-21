@@ -11,20 +11,20 @@ ${atelierFonts || FONT_IMPORT}
 /* ─── Reset ─────────────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-/* ─── Tokens — LFA cockpit palette ──────────────────────────────────────── */
+/* ─── Tokens — LFA Pearl White palette ──────────────────────────────────── */
 :root {
-  --bg:          #090909;
-  --bg-section:  #0e0e0c;
-  --fg:          #e0ddd5;
-  --fg-muted:    #4a4a44;
-  --fg-mid:      #909088;
-  --accent:      #DFE1E0;
-  --accent-dim:  #707070;
-  --accent-alt:  #A8A8A8;
+  --bg:          #F5F5F0;
+  --bg-section:  #EBEBE6;
+  --fg:          #1A1A18;
+  --fg-muted:    #8A8A84;
+  --fg-mid:      #5A5A54;
+  --accent:      #1A1A18;
+  --accent-dim:  #8A8A84;
+  --accent-alt:  #B0AEA8;
   --danger:      #c84a4a;
-  --success:     #6ec87a;
-  --border:      #1a1a18;
-  --border-mid:  #242420;
+  --success:     #3a9e48;
+  --border:      rgba(26,26,24,0.15);
+  --border-mid:  rgba(26,26,24,0.25);
 
   --f-display: 'Space Grotesk',     system-ui, sans-serif;
   --f-serif:   'Cormorant Garamond', Georgia, serif;
@@ -205,6 +205,7 @@ html, body {
 }
 
 /* ─── Progress bar — fuel gauge strip ───────────────────────────────────── */
+.spec-entry { break-inside: avoid; }
 .bar {
   height: 3px;
   background: var(--border-mid);
@@ -413,10 +414,10 @@ html, body {
 }
 
 /* ─── Magazine layout ────────────────────────────────────────────────────── */
-html, body { background: #111; }
+html, body { background: #E8E7E2; }
 .gazette {
-  background: #0a0a0a;
-  box-shadow: 0 6px 60px rgba(0,0,0,0.85), 0 2px 8px rgba(0,0,0,0.60);
+  background: #F5F5F0;
+  box-shadow: 0 6px 60px rgba(0,0,0,0.18), 0 2px 8px rgba(0,0,0,0.10);
   margin: 1.5rem auto;
 }
 .gazette-body--cols-2 {

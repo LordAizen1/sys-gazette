@@ -29,7 +29,7 @@ export function uptimeBucket(seconds) {
 export const cpu = {
   light: [
     v => `the powertrain idles with aristocratic ease at ${v}%.`,
-    v => `${v}% — a gentlemen's cruise. The reserves, as ever, held in hand.`,
+    v => `${v}%. A gentlemen's cruise; the reserves, as ever, held in hand.`,
   ],
   medium: [
     v => `${v}% of capacity brought to bear. The reserves, as ever, held in hand.`,
@@ -41,7 +41,7 @@ export const cpu = {
   ],
   critical: [
     v => `${v}%. the powertrain's reserves revealed in full. Thermal counsel advised.`,
-    v => `${v}% — all cylinders engaged, without exception. Monitor closely.`,
+    v => `${v}%. All cylinders engaged, without exception. Monitor closely.`,
   ],
 };
 
@@ -49,12 +49,12 @@ export const cpu = {
 
 export const memory = {
   comfortable: [
-    () => `the memory appointments — ample, as befits the class.`,
+    () => `the memory appointments: ample, as befits the class.`,
     () => `memory at ease. The complement stands largely unencumbered.`,
   ],
   moderate: [
     v => `${v}% of the memory complement engaged.`,
-    v => `${v}% — a considered occupation of the memory suite.`,
+    v => `${v}%; a considered occupation of the memory suite.`,
   ],
   pressured: [
     v => `${v}% of the memory complement engaged. Headroom diminishing.`,
@@ -62,7 +62,7 @@ export const memory = {
   ],
   critical: [
     v => `${v}% of the memory complement engaged. The estate strains at capacity.`,
-    v => `${v}% — the memory reserves exhausted. Attention warranted at once.`,
+    v => `${v}%. The memory reserves exhausted. Attention warranted at once.`,
   ],
 };
 
@@ -78,7 +78,7 @@ export const uptime = {
     d => `early hours: ${d} elapsed since commissioning.`,
   ],
   seasoned: [
-    d => `in continuous tenure these ${d} days — the hallmark of a well-kept estate.`,
+    d => `in continuous tenure these ${d} days, the hallmark of a well-kept estate.`,
     d => `${d} days of unbroken operation. The machine acquits itself admirably.`,
   ],
   weary: [
