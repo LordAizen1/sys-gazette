@@ -4,6 +4,11 @@
   "description": "System information as a designed magazine artefact",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LordAizen1/sys-gazette.git"
+  },
+  "homepage": "https://github.com/LordAizen1/sys-gazette#readme",
   "files": [
     "bin/",
     "src/",
