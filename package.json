@@ -1,6 +1,6 @@
 {
   "name": "sys-gazette",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "System information as a designed magazine artefact",
   "type": "module",
   "license": "MIT",
@@ -19,9 +19,9 @@
   },
   "main": "./src/index.js",
   "scripts": {
-    "start":        "node bin/sys-gazette.js",
-    "dev":          "node --watch bin/sys-gazette.js",
-    "embed-fonts":  "node scripts/embed-fonts.js"
+    "start": "node bin/sys-gazette.js",
+    "dev": "node --watch bin/sys-gazette.js",
+    "embed-fonts": "node scripts/embed-fonts.js"
   },
   "dependencies": {
     "mri": "^1.2.0",
